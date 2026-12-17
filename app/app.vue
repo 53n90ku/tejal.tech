@@ -1,8 +1,8 @@
 <script setup lang="ts">
 const baseTitle = '53n90ku';
 const baseDescription =
-  'Software developer. Lover of all things programming - always learning new stuff.';
-const baseOgImage = '/og-image.png';
+  'CS Undergrad at BITS Goa. Codes for fun :)';
+const baseOgImage = 'https://tejal.tech/og-tejal.png';
 const ogType = 'website';
 const author = 'Tejal';
 const ogSiteName = 'Tejal';
