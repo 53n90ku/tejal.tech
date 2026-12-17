@@ -30,6 +30,6 @@ const { data: repositories } = useFetch('/api/github/repositories');
 
     <Contact />
 
-    <Friends />
+    <Badges />
   </div>
 </template>
