@@ -29,5 +29,7 @@ const { data: repositories } = useFetch('/api/github/repositories');
     <BlogPosts />
 
     <Contact />
+
+    <Friends />
   </div>
 </template>
